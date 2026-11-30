@@ -103,7 +103,7 @@ publications:
       - title: "Discovering Bias by Learning Semantically Coherent Calibration Groups"
         link: "http://bdominique.github.io/assets/Neurips26_CalibrationWorkshop_main.pdf"
         authors: <b>Brandon Dominique</b>, Prudence Lam, Max Torop, Nicholas Kurtansky, Jochen Weber, Kivanc Kose, Veronica Rotemberg, Jennifer Dy
-        conference: Under review, 2026
+        conference: NeurIPS Workshop on Medical Reasoning with Vision Language Foundation Models (Med-Reasoner), 2026
       - title: "Uncertainty-Aware Group-Conditional Conformal Prediction"
         link:
         authors: <b>Brandon Dominique</b>, Prudence Lam, Jennifer Dy
