@@ -107,7 +107,7 @@ publications:
       - title: "Uncertainty-Aware Group-Conditional Conformal Prediction"
         link:
         authors: <b>Brandon Dominique</b>, Prudence Lam, Jennifer Dy
-        conference: Under review, 2026
+        conference: Manuscript in preparation
       - title: "On the Role of Calibration in Benchmarking Algorithmic Fairness for Skin Cancer Detection"
         link: "https://arxiv.org/abs/2511.07700"
         authors: <b>Brandon Dominique</b>, Prudence Lam, Nicholas Kurtansky, Jochen Weber, Kivanc Kose, Veronica Rotemberg, Jennifer Dy
@@ -115,7 +115,7 @@ publications:
       - title: "Prompt Templates: A Methodology for Improving Manual Red Teaming Performance"
         link: "https://www.piorkowski.net/papers/HEAL-CHI24.pdf"
         authors: <b>Brandon Dominique</b>, David Piorkowski, Manish Nagireddy, Ioana Baldini
-        conference: ACM CHI Conference on Human Factors in Computing Systems, 2024
+        conference: 1st HEAL Workshop at the ACM CHI Conference on Human Factors in Computing Systems, 2024
       - title: "(Best Student Paper) FactSheets for Hardware-Aware AI Models: A Case Study of Analog In Memory Computing AI Models"
         link: "https://research.ibm.com/publications/factsheets-for-hardware-aware-ai-models-a-case-study-of-analog-in-memory-computing-ai-models"
         authors: <b>Brandon Dominique</b>, David Piorkowski, Kaoutar El-Maghraoui, Lorraine Herger
